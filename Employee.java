@@ -1,38 +1,34 @@
 public class Employee {
 
-    // fields
+    //fields
     private int id;
     private String name;
     private String dept;
     private double salary;
 
-    // constructor - values set cheyyadaniki
+    //constructor
     public Employee(int id, String name, String dept, double salary) {
         this.id = id;
         this.name = name;
         this.dept = dept;
         this.salary = salary;
     }
-
-    // getters and setters
+    //getters and setters
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
-
     public String getName() { return name; }
     public void setName(String name) { this.name = name; }
-
     public String getDept() { return dept; }
     public void setDept(String dept) { this.dept = dept; }
-
     public double getSalary() { return salary; }
-    public void setSalary(double salary) { this.salary = salary; }
+     public void setSalary(double salary) { this.salary = salary; }
 
-    // salary * 12 return chestundi
+    
     public double calculateAnnualSalary() {
         return salary * 12;
     }
 
-    // bonus tho annual salary
+    // bonus 
     public double calculateAnnualSalary(double bonus) {
         return (salary * 12) + bonus;
     }
@@ -42,7 +38,7 @@ public class Employee {
         System.out.println(toString());
     }
 
-    // object print chesthe meaningful output vasthundi
+    //returns employee info
     @Override
     public String toString() {
         return "ID: " + id +
@@ -51,7 +47,7 @@ public class Employee {
                ", Salary: " + salary;
     }
 
-    // testing
+    //test
     public static void main(String[] args) {
         Employee emp = new Employee(101, "Shalana", "Software", 45000.0);
         emp.displayDetails();
