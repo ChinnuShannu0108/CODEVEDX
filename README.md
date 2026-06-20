@@ -1,6 +1,6 @@
 # CODEVEDX - Java Development Internship
 
-# Level 1 Tasks
+## Level 1 Tasks
 
 ### Task 1 - Core Java
 1. Armstrong Number checker
