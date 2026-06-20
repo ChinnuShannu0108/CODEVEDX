@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Fibonacci {
 
-    // fibonacci series generate cheyyadaniki
+    //to generate fibonacci series
     static void generateFibonacci(int n) {
         int f = 1, s = 1, t;
         System.out.println(f);
@@ -29,13 +29,13 @@ public class Fibonacci {
 
         int n = sc.nextInt();
 
-        // positive number check
+        // it checks positive number 
         if (n <= 0) {
             System.out.println("Please enter a positive number.");
         } else {
             generateFibonacci(n);
         }
 
-        sc.close();
+       
     }
 }
